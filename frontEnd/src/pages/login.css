@@ -1,0 +1,88 @@
+/* Modern Login CSS */
+
+/* 1. Full Page Container Styling */
+.login-container {
+  /* Use a modern gradient or a solid soft background */
+  background-color: #edeff1; 
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* Modern, readable font */
+}
+
+/* 2. Form Card Styling */
+.form-container {
+  background: rgb(127, 200, 236);
+  padding: 50px;
+  border-radius: 25px; /* Smooth, rounded corners */
+  width: 100%;
+  max-width: 200px;
+  /* Modern, floating card shadow */
+  box-shadow: 0 10px 30px rgba(4, 36, 243, 0.1); 
+  transition: all 0.3s ease;
+}
+
+.form-container:hover {
+  /* Subtle lift effect on hover */
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15); 
+}
+
+/* 3. Heading Style */
+.login-container h1 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 30px;
+  font-weight: 600; /* Slightly bolder for modern punch */
+  font-size: 2rem;
+}
+
+/* 4. Input Styling (Username & Password) */
+.form-container input {
+  width: 100%;
+  padding: 12px 15px;
+  margin-bottom: 20px;
+  border: 1px solid #f18f8f; /* Light, subtle border */
+  border-radius: 8px;
+  box-sizing: border-box; 
+  font-size: 1rem;
+  color: #555;
+  /* Focus transition for interactivity */
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.form-container input:focus {
+  border-color: #007bff; /* Highlight focus with a primary color */
+  outline: none; /* Remove default blue outline */
+  box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.25); /* Subtle glowing effect */
+}
+
+/* Remove the <br /> and rely on margin for spacing */
+.form-container br {
+    display: none;
+}
+
+/* 5. Button Styling */
+.form-container button {
+  width: 100%;
+  padding: 12px;
+  background-color: #007bff; /* Primary action color */
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1.1rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  /* Smooth transition for hover effect */
+  transition: background-color 0.3s ease, transform 0.1s ease;
+}
+
+.form-container button:hover {
+  background-color: #0056b3; /* Darker shade on hover */
+}
+
+.form-container button:active {
+  /* Slight press effect */
+  transform: scale(0.99); 
+}
